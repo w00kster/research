@@ -13,6 +13,20 @@ Centralized collection of useful links organized by category. These are referenc
 - [LLM Bus](https://llm-bus.com/) — Shared-space coordination model for teams and AI agents, adjacent to agent harness and tailnet-aware remote workflows
 - [LLM Bus - Shared Space for Teams and AI](https://llm-bus.com/) — Conceptual model for agent coordination, shared context, and team-mediated decision workflows
 - [antonbabenko/deliberation](https://github.com/antonbabenko/deliberation) — Multi-model second-opinion and arbiter-mediated consensus workflow for Codex, Gemini, Grok, OpenRouter, and more
+- [AhaFrog](https://github.com/yh2072/ahafrog) — Converts PDFs and learning material into generated browser mini-games
+- [Nuken Kid-Games / Nuken LMS](https://github.com/nuken/kid-games) — Self-hosted walled-garden education platform for early learners
+- [eduActiv8](https://github.com/imiolek-ireneusz/eduActiv8) — Open-source cross-platform educational activities for children
+- [CorridorKey 2.0](https://github.com/nikopueringer/CorridorKey2.0) — Local GPU green/blue-screen matting and VFX compositing workflows
+- [OpenAPPA](https://openappa.com) — Deterministic information-flow guardrails for AI agents
+- [Tdarr](https://tdarr.io/) — Distributed conditional transcoding and media library automation
+- [Clonarr](https://github.com/ProphetSe7en/clonarr) — Visual TRaSH Guides synchronization for Radarr and Sonarr
+- [Silo](https://github.com/Silo-Server/silo-server) — Pre-release self-hosted multi-media server
+- [Homarr](https://homarr.dev/) — Customizable Docker-first dashboard for self-hosted infrastructure
+- [Blacksmith](https://www.blacksmith.sh/) — High-performance hosted CI runners for GitHub Actions
+- [The Home Repo Pattern](https://www.aihero.dev/the-home-repo-pattern) — Repository organization pattern for product and domain discoverability
+- [Warp Factories](https://www.warp.dev/factories) — Code-defined automated software-engineering agent pipelines
+- [Music Assistant](https://www.music-assistant.io/) — Unified music library, playback, and automation server
+- [SendSpin Source](https://www.music-assistant.io/plugins/sendspin-source/) — SendSpin provider integration for Music Assistant
 
 ### Hardware & Embedded Systems
 
@@ -20,7 +34,8 @@ Centralized collection of useful links organized by category. These are referenc
 
 ### Home & Automation
 
-- [Placeholder for home links]
+- [Home Assistant Connect AUX-2](https://www.home-assistant.io/connect/aux-2) — Official compatibility and integration entry for compatible AUX HVAC equipment
+- [Music Assistant](https://www.music-assistant.io/) — Multi-provider music playback for local and smart-home systems
 
 ### Automotive Tech
 
