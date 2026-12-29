@@ -27,6 +27,12 @@ Centralized collection of useful links organized by category. These are referenc
 - [Warp Factories](https://www.warp.dev/factories) — Code-defined automated software-engineering agent pipelines
 - [Music Assistant](https://www.music-assistant.io/) — Unified music library, playback, and automation server
 - [SendSpin Source](https://www.music-assistant.io/plugins/sendspin-source/) — SendSpin provider integration for Music Assistant
+- [NOD (n8n)](https://nod.n8n.io/) — n8n-branded web resource
+- [Paradino documentation](https://docs.paradino.ai/) — Documentation portal
+- [Thunderbolt](https://app.thunderbolt.io) — Web application
+- [Herdr](https://github.com/herdrdev/herdr) — Runtime for coding agents, with persistent terminal sessions and support for local and remote machines
+- [Unkernel](https://github.com/pithings/unkernel) — Linux kernel compiled to WebAssembly for running a Linux environment in the browser
+- [Switch](https://github.com/sandbox-quantum/switch) — Open-source AI teammates for chat platforms, connecting coding agents and models to team workflows
 
 ### Hardware & Embedded Systems
 
